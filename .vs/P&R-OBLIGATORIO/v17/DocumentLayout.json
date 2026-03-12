@@ -1,0 +1,457 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|c:\\users\\p3dro\\onedrive\\documents\\p\u0026r-obligatorio\\pages\\reporteactividad.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\reporteactividad.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\pagbuscarorden.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\pagbuscarorden.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\pagcliente.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\pagcliente.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\pagtecnico.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\pagtecnico.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\iniciosesion.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\iniciosesion.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\clases\\basededatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:clases\\basededatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\pagcliente.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\pagcliente.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\styles\\disclientes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:styles\\disclientes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\styles\\disiniciosesion.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:styles\\disiniciosesion.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\pagorden.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\pagorden.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\reporteactividad.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\reporteactividad.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\pagbuscarorden.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\pagbuscarorden.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\pagorden.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\pagorden.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\clases\\orden.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:clases\\orden.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\bienvenida.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\bienvenida.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\bienvenida.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\bienvenida.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\iniciosesion.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\iniciosesion.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\styles\\disreporteactividad.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:styles\\disreporteactividad.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\styles\\disabout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:styles\\disabout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\clases\\tecnico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:clases\\tecnico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\pages\\pagtecnico.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:pages\\pagtecnico.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\styles\\disbienvenida.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:styles\\disbienvenida.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\styles\\distecnicos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:styles\\distecnicos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\styles\\disordenes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:styles\\disordenes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\clases\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0D130B-3C1F-4905-A241-D0117A9EB26E}|P\u0026R-OBLIGATORIO.csproj|solutionrelative:clases\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DisReporteActividad.css",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisReporteActividad.css",
+              "RelativeDocumentMoniker": "Styles\\DisReporteActividad.css",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisReporteActividad.css",
+              "RelativeToolTip": "Styles\\DisReporteActividad.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-23T20:29:12.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReporteActividad.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\ReporteActividad.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\ReporteActividad.aspx.cs",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\ReporteActividad.aspx.cs",
+              "RelativeToolTip": "Pages\\ReporteActividad.aspx.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T20:29:48.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReporteActividad.aspx",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\ReporteActividad.aspx",
+              "RelativeDocumentMoniker": "Pages\\ReporteActividad.aspx",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\ReporteActividad.aspx",
+              "RelativeToolTip": "Pages\\ReporteActividad.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-23T20:28:55.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PagBuscarOrden.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagBuscarOrden.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\PagBuscarOrden.aspx.cs",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagBuscarOrden.aspx.cs",
+              "RelativeToolTip": "Pages\\PagBuscarOrden.aspx.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwBIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T19:34:44.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PagBuscarOrden.aspx",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagBuscarOrden.aspx",
+              "RelativeDocumentMoniker": "Pages\\PagBuscarOrden.aspx",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagBuscarOrden.aspx",
+              "RelativeToolTip": "Pages\\PagBuscarOrden.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-21T19:34:04.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DisOrdenes.css",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisOrdenes.css",
+              "RelativeDocumentMoniker": "Styles\\DisOrdenes.css",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisOrdenes.css",
+              "RelativeToolTip": "Styles\\DisOrdenes.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-21T17:49:43.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PagOrden.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagOrden.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\PagOrden.aspx.cs",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagOrden.aspx.cs",
+              "RelativeToolTip": "Pages\\PagOrden.aspx.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAcwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T17:41:05.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PagOrden.aspx",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagOrden.aspx",
+              "RelativeDocumentMoniker": "Pages\\PagOrden.aspx",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagOrden.aspx",
+              "RelativeToolTip": "Pages\\PagOrden.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-21T17:40:16.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DisTecnicos.css",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisTecnicos.css",
+              "RelativeDocumentMoniker": "Styles\\DisTecnicos.css",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisTecnicos.css",
+              "RelativeToolTip": "Styles\\DisTecnicos.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-21T13:10:13.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PagTecnico.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagTecnico.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\PagTecnico.aspx.cs",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagTecnico.aspx.cs",
+              "RelativeToolTip": "Pages\\PagTecnico.aspx.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAADwv5sAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T13:12:03.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PagTecnico.aspx",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagTecnico.aspx",
+              "RelativeDocumentMoniker": "Pages\\PagTecnico.aspx",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagTecnico.aspx",
+              "RelativeToolTip": "Pages\\PagTecnico.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-21T13:50:29.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DisClientes.css",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisClientes.css",
+              "RelativeDocumentMoniker": "Styles\\DisClientes.css",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisClientes.css",
+              "RelativeToolTip": "Styles\\DisClientes.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-21T16:17:42.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PagCliente.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagCliente.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\PagCliente.aspx.cs",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagCliente.aspx.cs",
+              "RelativeToolTip": "Pages\\PagCliente.aspx.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAAAH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T12:44:09.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PagCliente.aspx",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagCliente.aspx",
+              "RelativeDocumentMoniker": "Pages\\PagCliente.aspx",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\PagCliente.aspx",
+              "RelativeToolTip": "Pages\\PagCliente.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-21T12:41:51.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DisAbout.css",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisAbout.css",
+              "RelativeDocumentMoniker": "Styles\\DisAbout.css",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisAbout.css",
+              "RelativeToolTip": "Styles\\DisAbout.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-21T13:38:37.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "About.aspx",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\About.aspx",
+              "RelativeDocumentMoniker": "About.aspx",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\About.aspx",
+              "RelativeToolTip": "About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-21T13:37:50.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DisBienvenida.css",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisBienvenida.css",
+              "RelativeDocumentMoniker": "Styles\\DisBienvenida.css",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisBienvenida.css",
+              "RelativeToolTip": "Styles\\DisBienvenida.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-21T13:04:52.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Bienvenida.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\Bienvenida.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\Bienvenida.aspx.cs",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\Bienvenida.aspx.cs",
+              "RelativeToolTip": "Pages\\Bienvenida.aspx.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T23:25:57.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Bienvenida.aspx",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\Bienvenida.aspx",
+              "RelativeDocumentMoniker": "Pages\\Bienvenida.aspx",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\Bienvenida.aspx",
+              "RelativeToolTip": "Pages\\Bienvenida.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-21T13:04:06.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DisInicioSesion.css",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisInicioSesion.css",
+              "RelativeDocumentMoniker": "Styles\\DisInicioSesion.css",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Styles\\DisInicioSesion.css",
+              "RelativeToolTip": "Styles\\DisInicioSesion.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-21T12:54:33.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InicioSesion.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\InicioSesion.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\InicioSesion.aspx.cs",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\InicioSesion.aspx.cs",
+              "RelativeToolTip": "Pages\\InicioSesion.aspx.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T20:05:24.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InicioSesion.aspx",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\InicioSesion.aspx",
+              "RelativeDocumentMoniker": "Pages\\InicioSesion.aspx",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Pages\\InicioSesion.aspx",
+              "RelativeToolTip": "Pages\\InicioSesion.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-21T12:52:03.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BasedeDatos.cs",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Clases\\BasedeDatos.cs",
+              "RelativeDocumentMoniker": "Clases\\BasedeDatos.cs",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Clases\\BasedeDatos.cs",
+              "RelativeToolTip": "Clases\\BasedeDatos.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T12:39:24.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Orden.cs",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Clases\\Orden.cs",
+              "RelativeDocumentMoniker": "Clases\\Orden.cs",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Clases\\Orden.cs",
+              "RelativeToolTip": "Clases\\Orden.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T17:39:33.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Tecnico.cs",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Clases\\Tecnico.cs",
+              "RelativeDocumentMoniker": "Clases\\Tecnico.cs",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Clases\\Tecnico.cs",
+              "RelativeToolTip": "Clases\\Tecnico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T14:32:41.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Clases\\Cliente.cs",
+              "RelativeDocumentMoniker": "Clases\\Cliente.cs",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Clases\\Cliente.cs",
+              "RelativeToolTip": "Clases\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T12:58:05.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Site.Master",
+              "RelativeDocumentMoniker": "Site.Master",
+              "ToolTip": "C:\\Users\\p3dro\\OneDrive\\Documents\\P\u0026R-OBLIGATORIO\\Site.Master",
+              "RelativeToolTip": "Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-21T12:40:34.296Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
